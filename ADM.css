@@ -1,0 +1,7 @@
+.admin-container { width: 95%; max-width: 1200px; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; font-size: 14px; }
+        th { background-color: #7e1871; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        .btn-excluir { background: #ff4d4d; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
+        .btn-voltar { display: inline-block; margin-bottom: 20px; text-decoration: none; color: #7e1871; font-weight: bold; }

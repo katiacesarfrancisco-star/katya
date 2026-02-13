@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cadastro.css">
+    <title>Cadastro de Denuncia</title>
+</head>
+
+
+<body>
+  <div class="container">
+    <h1>login</h1>
+    <p>faca o cadastro</p>
+    
+    <form id="loginForm">
+        <label for="usuario">E-mail ou CPF</label>
+        <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="******" required>
+
+        <div class="opcoes-extras">
+            <div class="checkbox-group">
+                <input type="checkbox" id="lembrar" name="lembrar">
+                <label for="lembrar" style="margin: 0; font-weight: normal;">Lembrar-me</label>
+            </div>
+            <a href="#" class="esqueceu-senha">Esqueceu a senha?</a>
+        </div>
+
+        <button type="submit" class="botao">Entrar</button>
+    </form>
+
+    <div class="footer-login">
+        Ainda não tem uma conta? <br>
+        <a href="login.html">Cadastrar nova denúncia</a>
+    </div>
+</div>
+<script src="cadastro.js"></script>
+
+</body>
+</html>

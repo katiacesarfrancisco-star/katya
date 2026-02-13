@@ -1,0 +1,89 @@
+ 
+   * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #cd0ebd;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 400px; /* Login costuma ser mais estreito */
+            width: 100%;
+            background: #ffffff;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 { color: #333; text-align: center; font-size: 24px; margin-bottom: 10px; }
+        p { text-align: center; color: #777; font-size: 14px; margin-bottom: 20px; }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        /* Checkbox alinhado */
+        .opcoes-extras {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            font-size: 13px;
+        }
+
+        .checkbox-group { display: flex; align-items: center; }
+        input[type="checkbox"] { width: auto; margin-right: 8px; margin-top: 0; }
+
+        .esqueceu-senha {
+            color: #cd0ebd;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .botao {
+            width: 100%;
+            margin-top: 25px;
+            padding: 15px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .botao:hover { background: #218838; }
+
+        .footer-login {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 14px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        .footer-login a {
+            color: #cd0ebd;
+            text-decoration: none;
+            font-weight: bold;
+        }
